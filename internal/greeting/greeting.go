@@ -8,3 +8,6 @@ func Hello(name string) {
 func Bye(name string) {
 	fmt.Printf("Пока, %s!\n", name)
 }
+func Byu(name string) {
+	fmt.Printf("Пока, %s!\n", name)
+}
